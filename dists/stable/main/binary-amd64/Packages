@@ -1,17 +1,17 @@
 Package: hilbert
-Version: 0.2.12
+Version: 0.2.13
 Architecture: amd64
 Maintainer: Kazi Abu Rousan
-Installed-Size: 80614
+Installed-Size: 80664
 Depends: libwebkit2gtk-4.1-0, libgtk-3-0
 Section: editors
 Priority: optional
 Homepage: https://github.com/aburousan/hilbert-editor
-Filename: pool/main/h/hilbert/Hilbert_0.2.12_amd64.deb
-Size: 39362476
-MD5sum: 1f3402cd8945739bd364a4523505ea38
-SHA1: 11d01fd8705d62e94015fde8b22ed729e5c83b0a
-SHA256: b0e442765986796e868636119bd8c6b0b0c9794cc656b0f4cc9d583202548a7c
+Filename: pool/main/h/hilbert/Hilbert_0.2.13_amd64.deb
+Size: 39383702
+MD5sum: 55703cf57c3f7acc3453dad6784b9218
+SHA1: 41fe98ecfde98b87859b6106ab4b4a69ad3d8e8e
+SHA256: 4ad50b3326fa07db5f5a5a155154e24f80470878c297f9c8c6da90865714f7f9
 Description: Offline editor for Typst, aimed at maths and physics writing
  Hilbert is a local, offline desktop editor for the Typst typesetting language.
  It compiles and previews as you type, with tools for equations, figures, plots,
