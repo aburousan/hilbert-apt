@@ -8,30 +8,30 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Hilbert — offline Typst editor
-Date: Thu, 26 Nov 2026 10:36:58 UTC
+Date: Sat, 05 Dec 2026 13:51:55 UTC
 MD5Sum:
- e86a24b27cd2dddc936cc3d26deaf68e 770 main/binary-amd64/Packages
- 2ffb41a2e04d1af272d136fdf297c9ca 527 main/binary-amd64/Packages.gz
+ 04988e93ba73b7c482d245312ea029a5 770 main/binary-amd64/Packages
+ 72d815b91029d42baae706ebf3cca5ac 526 main/binary-amd64/Packages.gz
 SHA1:
- 56248b2e6414a642d3f902db845ab04f31d516c5 770 main/binary-amd64/Packages
- 4340677542f48b2ca9901ef732d64bc23768df6a 527 main/binary-amd64/Packages.gz
+ b3689716e5d37f3bbf5344f2ee84b34a4dd25c6c 770 main/binary-amd64/Packages
+ d0e55c89be3f0dba487856254f0924d448ed6cbd 526 main/binary-amd64/Packages.gz
 SHA256:
- e2f9646b02d04a5a5f007ffd47d5d02b8cd1deccc2e6faae742c92a4400613d1 770 main/binary-amd64/Packages
- 314ffa6316ac3f6830aa35022bc744128b27e9b6994774a1a3342c3f444c6aec 527 main/binary-amd64/Packages.gz
+ ee18c33261ce03d5b0a616ce90083150c4a7a0dec819e41c91caba9da3a8b69e 770 main/binary-amd64/Packages
+ 68052a13b3feabbb6c83525107477ca154a403a9d9db282634f96392e37f8a56 526 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAEBCAA5FiEE+WkX2s6UH+ZaaZmUf5quVAnyl2wFAmsIC9MbFIAAAAAABAAO
-bWFudTIsMi41KzEuMTIsMCwzAAoJEH+arlQJ8pdsgfQQAJQbiYXBVlw/JxGLnm7M
-3BQEAywVf0P8JBiy0mhzwBAo6khC/ozJOg/FUCjWl/MuBLHsVhew5nczFMziLPhK
-668g8by6O/bRWkbFqVSC/DgXPwyOrwRRipk5tNnbPRV/74LsN5PknXFuDj3nyUeR
-vFwb0j/Z8AidGgV6oFPY8iyvJl7FusbfI4WdrncKcomozCeQDOK6P0F3qcob/R4L
-f6SOo55p+wFiDPWUMI8hfsLrqVgcRsbkPkshYJIjtgyuwdrC/k11EcVCvUIVJf2/
-C+CNbK/wCSXR/vYyS3lUx1FY0Gq3Uak7Y3SvFhQDd+QLwC28WT3BiGUNhYArJMLI
-ocz+wK7gPNkjUOPzI5wHSquiFfc2Jt6pIscEPpAwnGyQBBAwD9oYcr6u6WERwiv5
-t9voU6irS0Ppi/0HzfZYB9LYpGUYWBTRcS9s00dJLFsfOh4Kv3nqZ58T7a4iCL3/
-/PvaJ1uUNYYMTuNvniLaTGCXwWHmuTFsfXLWdk+InIBMWyVdWPJNksrF6r1HOkL1
-Ntyu//CqTa49lZJ9pTRcq/LowN/zuX5TxjwWQBfT3bhi7rL4WPPLK9xe4n3E/L24
-NVu7j6DB0Y1nKcH/ct4y7OIQxsVZEIQainvwWhbuAcoI+kPX3kr240vRZYtHrj70
-M4z7/5MLtx9lmJiPgMZ4G3+n
-=2Lki
+iQJPBAEBCAA5FiEE+WkX2s6UH+ZaaZmUf5quVAnyl2wFAmsUFwEbFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMCwzAAoJEH+arlQJ8pdssdYQAKrsyu4+f3nnBvvq1lYb
+m3CAhtqcs6K24xsugLI7mVdLkQQvazwfrArCWfZiqgQC6W6Duz5/OHLnosIrmHWC
+eVyZ9At1TnGFS7KoOOSmj7hMZauTmJs13kdzpRCJqV62Fq4G7N4MNRemODVcxyqF
+ehiRoHqIFkVpcIe5Uuw/1N0PwOWfjp8idPNpKtWpS3n+CoT07XDqSW2Ypeovu0kl
+YdU3yshHG8HZrnTVsGXWLOt3iZ98zLhPws2kVMvmRfoda1kH5ldrN7iKBs8d0zyN
+EJDh8MkSpE1nV7Z0klEEqvW8XKRUtwEEcR1ZF9xFKXW8UjBh0USPWNqGcLytvpYL
+ee0fan9xfr++8/GZ6Mmlczay3a7qtg/FuNSSPSVmI+8z18TLu0wjCHv0235dfs7C
+qZgj6siJc+rfxACDU7bq0rxX4tZmAGa9k5lrIHY3cd8OXok47hXQVfAimOj2xUWS
+vNAhaW8DCJRTVnIPpxkiO/UDBEYkz+ViYjZ6D60MYlC4Z1/LSI586hs3xh89Txnd
+P2TICbuJNSeLEJXrU3QXKvw622qyS4auBIIztzOE6evA4f2v1Cx6A2WBmnk6xRl5
+/SOW4VYVkuSgnNz8PWuDeuQp4zv9nqQqKNZi2S3YVeUBgI/Sr76jLagqpRcI7kqv
+JJ2mq1ssPrvrOg8Xnt/ZPn2E
+=XqIb
 -----END PGP SIGNATURE-----
