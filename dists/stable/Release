@@ -5,13 +5,13 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Hilbert — offline Typst editor
-Date: Sat, 05 Dec 2026 13:51:55 UTC
+Date: Tue, 29 Dec 2026 11:28:06 UTC
 MD5Sum:
- 04988e93ba73b7c482d245312ea029a5 770 main/binary-amd64/Packages
- 72d815b91029d42baae706ebf3cca5ac 526 main/binary-amd64/Packages.gz
+ ba0a3550d164d7cc10bcb9d6f25acd1b 773 main/binary-amd64/Packages
+ 4157ec4fe2a234be806eb8a065c051bc 531 main/binary-amd64/Packages.gz
 SHA1:
- b3689716e5d37f3bbf5344f2ee84b34a4dd25c6c 770 main/binary-amd64/Packages
- d0e55c89be3f0dba487856254f0924d448ed6cbd 526 main/binary-amd64/Packages.gz
+ c2b4470f2bfc2d627ce79ba2f722e941d274beb7 773 main/binary-amd64/Packages
+ 3684d46e6be190b56cd4a30298b4d2a7f528ca7e 531 main/binary-amd64/Packages.gz
 SHA256:
- ee18c33261ce03d5b0a616ce90083150c4a7a0dec819e41c91caba9da3a8b69e 770 main/binary-amd64/Packages
- 68052a13b3feabbb6c83525107477ca154a403a9d9db282634f96392e37f8a56 526 main/binary-amd64/Packages.gz
+ 0b6b327d1a0b5ab1403096fc373a887a51675a5e34d3ecf26241ae8474156655 773 main/binary-amd64/Packages
+ 9d3b87c4ae8c6e7b46945e387e8b8e28c66b7c4fe74cd28add0af4890821268c 531 main/binary-amd64/Packages.gz
